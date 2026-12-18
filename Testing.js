@@ -401,4 +401,84 @@ eight(dividedBy(three())); */
 // donuts.push(true);
 // console.log(donuts);
 
+// var donuts = ["glazed", "chocolate frosted", "Boston creme", "glazed cruller"];
+// donuts.splice(-1, -2,"vanilla flovered"); // removes "chocolate frosted" at index 1 and adds "chocolate cruller" and "creme de leche" starting at index 1
 
+// console.log(donuts);
+
+/*
+ * Programming Quiz: Colors of the Rainbow (6-4)
+ *
+ * Use only the splice() method to modify the rainbow variable:
+ *  - remove "Blackberry"
+ *  - add "Yellow" and "Green"
+ *  - add "Purple"
+ */
+
+// var rainbow = ['Red', 'Orange', 'Blackberry', 'Blue'];
+
+// // your code goes here
+
+// rainbow.splice(2,1,"Yellow","Green");
+// rainbow.splice(5,0,"Purple")
+// console.log(rainbow);
+
+// // indexOf() method
+
+// var names = ["John", "Mary", "David"];
+
+// console.log(names.indexOf("Mary")); // 1
+// console.log(names.indexOf("David")); // 2
+// console.log(names.indexOf("Denzel")); // -1
+
+// var numbers = [5, 10, 15, 20];
+
+// var result = numbers.filter(function(number) {
+//     return number > 5;
+// });
+
+// console.log(result); 
+
+// concat() method
+
+// var first = [1, 2];
+// var second = [3, 4];
+// var third = [5,6];
+
+// var combined = first.concat(second,third);
+
+// console.log(combined);
+// [1, 2, 3, 4]
+
+// var passengers = ["John", "Mary", "David", "Sarah"];
+
+// passengers.forEach(function(passanger, index) {
+//     console.log(index + ": " +passanger)
+// });
+
+/*
+ * Programming Quiz: Another Type of Loop (6-8)
+ * QUIZ REQUIREMENTS
+ * Use the existing `test` variable and write a `forEach` loop
+ * that adds 100 to each number that is divisible by 3.
+ *
+ * Things to note:
+ *  - Inside the loop, you must use an `if` statement to verify code is divisible by 3
+ *  - Inside the loop, you can updade an element ONLY by using the arrayName[index]
+ *  - Outside the loop, you can use `console.log` to verify the `test` variable 
+ */
+
+var test = [12, 929, 11, 3, 199, 1000, 7, 1, 24, 37, 4,
+    19, 300, 3775, 299, 36, 209, 148, 169, 299,
+    6, 109, 20, 58, 139, 59, 3, 1, 139
+];
+
+// Write your code here
+
+test.forEach(function(num, index) {
+    if(num % 3 === 0) {
+        test[index] += 100;
+    }
+});
+
+console.log(test);
