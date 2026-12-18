@@ -1,0 +1,42 @@
+/*Given the triangle of consecutive odd numbers:
+
+             1
+          3     5
+       7     9    11
+   13    15    17    19
+21    23    25    27    29
+...
+Calculate the sum of the numbers in the nth row of this triangle (starting at index 1) e.g.: (Input --> Output)
+
+1 -->  1
+2 --> 3 + 5 = 8
+ */
+
+// function rowSumOddNumbers(n) {
+//     var total = 0;
+
+//     var row = n * (n-1) + 1 ;
+
+//     for ( var i = 0; i < n; i++) {
+//         total += row;
+//         row += 2;
+//     }
+//     return total;
+// }
+
+// console.log(rowSumOddNumbers(3));
+// var numbers = [1, 2, 3];
+
+// var result = numbers.forEach(function(number) {
+//     return number * 2;
+// });
+
+// console.log(result);
+
+var names = ["denzel", "pablo", "mark"];
+
+var upperCaseNames = names.map(function(name) {
+    return name.toUpperCase();
+});
+
+console.log(upperCaseNames);

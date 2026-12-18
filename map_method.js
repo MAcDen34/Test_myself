@@ -27,8 +27,8 @@ Here is an exmpale */
  *  - each entry in the totals array must be a number
  *  - each number must have an accuracy of two decimal points
  */
- 
- /*
+
+    /*
  * QUIZ REQUIREMENTS
  * - Your code should have the variables `bills` and `totals`
  * - Your `bills` array should call the `map()` method and store the return of `map()` in the `totals` array
@@ -43,9 +43,9 @@ var bills = [50.23, 19.12, 34.01,
 ];
 
 var totals = bills.map(function(bill) {
-    var tip = bill * 0.15
-    var total = bill + tip;
-    return total;
+    var sum = bill * 1.15;
+
+    return Number(sum.toFixed(2));
 });
 
 console.log(totals);
